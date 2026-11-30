@@ -49,12 +49,7 @@
 - 🚀 Building projects and improving my problem-solving skills.
 - 🎯 Goal: Become a skilled Software Engineer.
 
-**"Consistency is the key to turning ideas into reality."**
-
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Coding Animation"/>
-    </td>
+**"Consistency is the key to turning ideas into reality"**
   </tr>
 </table>
 
