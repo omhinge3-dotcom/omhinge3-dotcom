@@ -162,35 +162,27 @@
 
 ---
 
-## 🌐 Connect With Me
+
+<!-- CONNECT WITH ME -->
+<h2 align="center">🌐 Connect With Me</h2>
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+  <a href="https://www.linkedin.com/in/om-hinge-535035387/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
-  <a href="https://x.com/YOUR_X_USERNAME">
-    <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
-  </a>
 
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME">
+  <a href="https://www.instagram.com/hinge_74om_/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
-    <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE_CHANNEL">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-F8BBD0?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:omhinge3@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
 </div>
+
 
 ---
 
